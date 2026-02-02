@@ -1,0 +1,32 @@
+.board {
+  display: inline-block;
+  margin-top: 12px;
+  border: 2px solid #333;
+}
+.row {
+  display: flex;
+}
+.cell {
+  width: 48px;
+  height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  border: 1px solid #666;
+  background: #fff;
+  cursor: pointer;
+}
+.selected {
+  outline: 3px solid rgba(0, 120, 215, 0.6);
+}
+.headerRow {
+  display: flex;
+  justify-content: flex-start;
+  gap: 8px;
+}
+.hint {
+  margin-top: 8px;
+  font-size: 13px;
+  color: #444;
+}

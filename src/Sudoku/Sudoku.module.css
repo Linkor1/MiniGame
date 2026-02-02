@@ -1,0 +1,21 @@
+.sudoku {
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+    grid-template-rows: repeat(9, 1fr);
+    width: fit-content;
+}
+
+.headerRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.headerRow button {
+    padding: 6px 10px;
+    border-radius: 4px;
+    border: 1px solid #888;
+    background: #f5f5f5;
+    cursor: pointer;
+}

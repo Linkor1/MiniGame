@@ -1,0 +1,31 @@
+.homeButton {
+    position: absolute;
+    top: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 30px;
+    padding-left: 20px;
+    margin: 12px;
+    background-color: rgb(71, 71, 71);
+    border-radius: 15px;
+    color: white;
+    font-weight: 700;
+}
+
+.arrow {
+    width: 20px;
+    height: 20px;
+    margin-right: 8px;
+    clip-path: polygon(
+        0% 50.13%,
+        50.13% 0%,
+        24.25% 47.17%,
+        100.25% 37.94%,
+        100.25% 67.15%,
+        24.25% 56.19%,
+        50.13% 100.25%
+    );
+    background-color: #ffffff;
+}

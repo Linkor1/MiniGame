@@ -1,0 +1,24 @@
+.wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    width: auto;
+    flex-direction: row;
+    gap: 16px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    color: blueviolet;
+    font-size: 30px;
+}
+
+.column {
+    flex-direction: column;
+}
+
+.center {
+    justify-content: center;
+}
